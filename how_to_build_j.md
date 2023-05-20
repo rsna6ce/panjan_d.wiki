@@ -60,3 +60,5 @@
 * 同等品使用可  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0fead866-dff1-4c7e-9029-e4172836d2d0)
  
+## 3Dモデル
+* Thingiverse 準備中
