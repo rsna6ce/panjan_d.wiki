@@ -284,7 +284,7 @@ start finished
 * バッテリーボックス固定ステーpanjan_stay2.stlにESP32/モータードライバを通す  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/074ed971-7c29-4c07-93f0-fdf8c0fe5b28)
 * バッテリーボックスを載せて配線接続する（極性間違いに注意）  
-![image](https://github.com/rsna6ce/panjan_d/assets/86136223/a94bf85e-adfb-4f67-a958-4c6112853df9)
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/70da828f-9542-46f8-b90d-70b2b5a80ba1)
 * バッテリーボックス固定ステーをモーター固定リングにワッシャーを通してM3x8ネジで取り付ける（配線抜けに注意）  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0e3f38ea-0d68-4517-9254-9d6c8b94900a)
 * バッテリーボックス固定ステーにバッテリーボックスをM2x6タッピングネジで取り付ける  
@@ -293,3 +293,31 @@ start finished
 * モーターに配線を接続する  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/7f453b39-7424-4273-beba-0961cc21e02c)
 ### 外装カバー取り付け
+* 中央リングのステー中央のネジを一度外す  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/00611b2c-b987-4e1a-879d-3baae64fa9f1)
+* 外したネジを外装カバー固定用ステーpanjan_stay4.stlに通す（これを留めるために32mm以上の軸のドライバーが必要）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0d1ffbcf-06d2-4af0-8d46-9902d10057f3)
+* 外装カバー固定用ステーを中央リングに固定する（上と左右合わせて3か所）  
+ドライバーは上の四角の穴を通して回す  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/493f2179-dd78-4ad2-bd4f-feab38620fd6)
+* 上の外装カバー固定用ステーにはスポンジテープを、左右にはファスナー両面テープを貼り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/c9401f31-0cb8-48e6-a153-405c44a3ee3f)
+* 外装カバーの上端をガムテープなど強力なテープで留める  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0854ca40-a00a-410e-aa7f-33ec37f7facc)
+* 外装カバーの左右にファスナー両面テープを貼り付ける（外装カバー固定用ステーと位置を合わせる）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/aa7d5624-65e9-4cde-8375-0db2845a164d)
+* 上の外装カバー固定用ステーと位置を合わせて外装カバーをかぶせて、左右のファスナー両面テープで固定する  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/aba0e034-3b6a-4962-8ad7-bb574ea96481)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/685cb249-fcc0-4445-83a9-23fdead47f7b)
+
+## 遊び方
+* 単三電池をいれる
+  * あえてスイッチは付けていません。遊び終わったら電池を外してください
+* 10秒程度待つ
+* スマートフォンのブラウザでipアドレスにアクセスする
+  * ipアドレスが分からなくなってしまった？
+    * ipアドレスを調べる方法（準備中）
+* ブラウザのボタンで操作する
+  * 上/下：前進/後進
+  * 左/右：その場旋回 左/右
+  * 斜め：カーブ走行
