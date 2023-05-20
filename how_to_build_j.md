@@ -95,7 +95,7 @@
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/5651998f-a194-4f79-b59e-eb1c80677d71)
     * panjan_gear2.stl
       * モーターギア
-      * 印刷数 1  
+      * 印刷数 2  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/97439bd5-e9aa-407e-a5ce-b185ad5e9aeb)
     * panjan_part1.stl
       * モーター固定リング
@@ -193,7 +193,8 @@ start finished
 ```
 * ブラウザでipアドレスにアクセス
 アドレスバーにipアドレスを入力してEnter
-* ブラウザボタンを押してコマンドが認識されていることを確認
+* ブラウザボタンを押してコマンドが認識されていることを確認  
+ブラウザ種類によってはボタンの大きさが揃わない場合があり改善検討中・・・  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/557b7d35-05d5-473f-a244-c64186012b12)
 * 問題なければArduinoIDEとブラウザを終了し、ESP32を取り外す
 ## 組み立て手順
