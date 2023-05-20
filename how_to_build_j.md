@@ -215,8 +215,8 @@ start finished
     * panjan_gear1.stlの内径は、リール軸の直径+0.4mm程度で、きっちりはまって回らないようにする
     * panjan_part1.stlとpanjan_part2.stlの内径は、リール軸の直径+1mm程度で、軽くするする回るようにする
   * リミックス方法は別のページをみてください
-    * Windows 3D builderを使った方法を紹介
-    * 準備中・・・
+    * Windows 3D builderを使った方法を紹介  
+https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
 ### サイドカバー取り付け
 * 赤線部分に木工ボンドを塗ってpanjan_cover2.stlを貼り付ける (左右2枚作る)  
 木工用ボンドは凹凸に強く、ほどほどの強さで接着できる（簡単には剥がれないが剝がそうと思えばはがせる）  
