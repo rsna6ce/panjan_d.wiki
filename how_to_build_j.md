@@ -169,7 +169,7 @@
   Leaving...
   Hard resetting via RTS pin...
   ```
-* WifiルーターのWPS機能の接続受付を有効にする  
+* WifiルーターのWPS機能の接続受付を開始する  
 ipアドレスとmacアドレスをメモに書いて控えておく
 ```
 hello. panjan_d.
@@ -184,8 +184,8 @@ Starting WPS
 hello. panjan_d.
 WiFi.begin
 .......wifi connected.
-192.168.0.196 ---------> (ip アドレス)
-78:E3:6D:54:FA:EC -----> (mac アドレス)
+192.168.0.196 -----------------> (ip アドレス)
+78:E3:6D:54:FA:EC -------------> (mac アドレス)
 start finished
 
 (準備完了)
@@ -260,7 +260,7 @@ start finished
 * バッテリーボックス背面にM2x6タッピングビスで、配線固定用ステー2つを取り付ける  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/3d7291c7-51b1-4fed-b0fe-d0bebde0a49d)  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/6af76487-30e7-45d0-a26c-0629b9817c49)
-* マイナスの線をプラス側に持ってきて結束バンドでとめる
+* マイナスの線をプラス側に持ってきて結束バンドでとめる  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0a289531-625f-451f-8687-1c74b572b0fd)
 ### ESP32/モータードライバ配線組み立て
 * ESP32のピンヘッダを外す
