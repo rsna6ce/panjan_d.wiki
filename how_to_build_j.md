@@ -245,6 +245,7 @@ start finished
   * それでも緩い場合は、メインギヤをリミックスして内径を0.2mmほど小さく調整してみる
 ### ステー取り付け
 * 中央リングpanjan_part2.stlに3つのステーpanjan_stay.stlをM3ワッシャーとM3x8で固定する。  
+中央リングの内面にもロウソクを塗り込む  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/57bd1611-9a55-48aa-b980-c43034455174)  
 * ステーは中央に取り付けるようにする。偏りがあるのはダメ  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/21ada2e6-63be-47b9-ba00-c85099ca3d5b)
@@ -273,6 +274,12 @@ start finished
     * ESP32のピンにハンダごてを寝かせて当ててゆっくり5秒まる
     * ラジオペンチで引き抜く
     * すべてのピンを外す
-* 配線図のようにハンダ付けして配線する
+* ESP32の裏面に耐震マットでDRV8833を貼り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/cb46ecf7-8333-43cf-a257-687e7f785cac)
+* 配線図のようにハンダ付けして配線する  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/5be0fe0a-c721-4d92-b129-ec566809d842)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/c6a41c36-2825-4165-81fc-c17272b75895)
+* モータ側にも電線をはんだ付けする  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/06149d18-5623-4a42-b583-7259524408b6)
 
 ### 外装カバー取り付け
