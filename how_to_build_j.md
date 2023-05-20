@@ -142,17 +142,16 @@
   * https://github.com/rsna6ce/panjan_d
   * git cloneする
   * または、ZIPダウンロードしてから展開する  
-**※展開されたディレクトリpanjan_d-mainをpanjan_dに変換すること**  
+**※展開したディレクトリ名`panjan_d-main`を`panjan_d`に変換すること**  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/2fc428f4-07c0-415d-83c9-a6df49b49c13)
-
+* panjan_d.ino を Arduino IDEで開く
 * ESP32とWindowsPCをMicroUSBケーブルで接続
 * ボード設定
     * Aideepen ESP32 DOIT ESP32 DEVKIT V1互換の場合  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/395a0459-ebc2-4cf6-9bf5-958569adaafb)
     * COMポート番号は環境に合わせて設定する
 * PANJAN-DはWPSによりで2.4GHz Wifi接続に接続するようになっている
-  * WPSを使用せず固定のSSIDに接続したい場合、panjan_d.ino 36行目の設定にSSIDとパスワードを入力しておく  
-（WPSを使用する場合は入力せずこのままでよい）  
+  * もしWPSを使用せず固定のSSIDに接続したい場合panjan_d.ino 36行目の設定にSSIDとパスワードを入力しておく（WPSを使用する場合はこのままでOK）  
     ```
     const char* ssid = "";
     const char* password = "";
@@ -197,12 +196,71 @@ start finished
 ブラウザ種類によってはボタンの大きさが揃わない場合があり改善検討中・・・  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/557b7d35-05d5-473f-a244-c64186012b12)
 * 問題なければArduinoIDEとブラウザを終了し、ESP32を取り外す
-## 組み立て手順
+## 組み立て作業手順
 ### フィラメントリールを切る
+* プラバンカッターを tool_cutter_holder.stl にセットする  
+プラバンカッターはおそらく同等品使用を使用可能、写真は[NT 作業用カッター M-500P](https://amazon.co.jp/dp/B005TCT794/)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/03d180f8-f2ef-40a3-a905-9a6296a48fab)   
+* リールを回転させながら少しずつ切り込みを入れていき、ところどころ穴が開いたらカッターで切ってつないでいく。ケガに注意！！  
+出来るだけリールの軸に垂直に、そして直線で切ることがスムーズに回転するポイントである。切り終わったらカッターなどでバリを取る。  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/b0db270f-d7c3-475c-ae97-a8faf23e7ef1)
+### フィラメントリールの寸法測定
+* 作者はANYCUBIC PLAのリールを材料にして、ANYCUBIC 4max Pro2 で制作している
+  * 軸の直径 : 80.4mm  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/68e13e6a-a684-43fe-a613-e23c04f70476)
+  * 軸の長さ : 52.2mm（リールの壁と壁の間隔）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/4bbc8897-339d-491f-819f-d6a73b7b64f5)
+* 他のメーカーのリールを使う場合、他の3Dプリンターでは精度やサイズがことなる場合がある
+  * 必要に応じてリミックス用の3mfファイルでサイズ調整したstlを作ってください
+    * panjan_gear1.stlの内径は、リール軸の直径+0.4mm程度で、きっちりはまって回らないようにする
+    * panjan_part1.stlとpanjan_part2.stlの内径は、リール軸の直径+1mm程度で、軽くするする回るようにする
+  * リミックス方法は別のページをみてください
+    * Windows 3D builderを使った方法を紹介
+    * 準備中・・・
 ### サイドカバー取り付け
+* 赤線部分に木工ボンドを塗ってpanjan_cover2.stlを貼り付ける (左右2枚作る)  
+木工用ボンドは凹凸に強く、ほどほどの強さで接着できる（簡単には剥がれないが剝がそうと思えばはがせる）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/dcd8a9a2-b933-4f30-8adb-1d94d63c0374)
+* 外側にフィラメント模様が見えるように貼り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/a9ba617e-b658-4b7f-8c9d-2897000bce96)
 ### モータ駆動パーツ組み立て
+* 今回は3mmの穴にM3ネジを直接ねじこんでセルフタップする方式を採用している  
+モータ固定リングの組み立て前に一度M3ネジをねじ込んでネジ山を作る  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/e496980c-b0d9-4d41-89a5-5b3b213d7da8)
+* モーター軸にギヤpanjan_gear2.stlを取り付けてモータ固定リングpanjan_part1.stlにM3x30で取り付ける（左右2つ作る）  
+この時ギヤードモーターの突起がギヤと反対側に来るように取り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/bb758f71-7711-4738-b18d-3fd35ba56a05)
+* モータ固定リングの内側にロウソクをごしごし塗り付ける  
+ロウソクは潤滑効果があり、個体なので垂れず、ホコリが付かないという特長がある  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/eaf403b9-bbc9-4d31-8e65-68676b34c07c)  
+モーター固定リングとリールがスムーズ回転することを確認する  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/fecec927-2926-4035-b14a-ee5d1b86fbce)
 ### メインギヤ取り付け
+* メインギヤpanjan_gear1.stlをギヤとメインギヤが嚙み合うように位置を調整しながらいれる（左右2つ作る）  
+さらにスペーサーtool_spacer.stlを入れて、リール軸の切断面と高さを合わせることでリール軸に垂直にメインギヤを取り付けることが出来る  
+高さを合わせたらスペーサーは外す  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/91655ba9-e780-4905-87b0-e9efc572e883)
+* もしメインギヤが少し緩くて力を入れると回ってしまう場合、
+  * 木工用ボンドを指で薄く塗って、よく乾かしてからはめると固く出来る場合がある
+  * それでも緩い場合は、メインギヤをリミックスして内径を0.2mmほど小さく調整してみる
 ### ステー取り付け
+* 中央リングpanjan_part2.stlに3つのステーpanjan_stay.stlをM3ワッシャーとM3x8で固定する。  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/57bd1611-9a55-48aa-b980-c43034455174)  
+* ステーは中央に取り付けるようにする。偏りがあるのはダメ  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/21ada2e6-63be-47b9-ba00-c85099ca3d5b)
+### 左右モーター固定リング取り付け
+* 左右のモーター固定リングとと中央リングをつなぐ  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/4a237cec-0caa-4c4e-9df4-1bd1dea9b4bd)
+* ギヤと固定リングの隙間は目視で0.3mm程度、隙間をあける。締めすぎるとスムーズに回らない。
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/cb27d813-4cdb-4542-a1b1-ccad4dd6c140)
 ### バッテリーボックス組み立て
+* バッテリーボックスに単三電池3本が互い違いに直列に入るよう端子をいれて電線をはんだ付けする    
+赤い線がプラス約5cm、緑の線がマイナス15cm、それぞれ2本ずつ電線をつなぐ  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/22330d3c-fdff-47cc-9f3b-a8fa6b401afd)
+* バッテリーボックス背面にM2x6タッピングビスで、配線固定用ステー2つを取り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/3d7291c7-51b1-4fed-b0fe-d0bebde0a49d)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/1d9f80a4-71dc-47de-9c66-46e9637b56f4)
+
+
 ### ESP32/モータードライバ配線組み立て
 ### 外装カバー取り付け
