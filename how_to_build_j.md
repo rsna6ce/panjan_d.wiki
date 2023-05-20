@@ -259,8 +259,20 @@ start finished
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/22330d3c-fdff-47cc-9f3b-a8fa6b401afd)
 * バッテリーボックス背面にM2x6タッピングビスで、配線固定用ステー2つを取り付ける  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/3d7291c7-51b1-4fed-b0fe-d0bebde0a49d)  
-![image](https://github.com/rsna6ce/panjan_d/assets/86136223/1d9f80a4-71dc-47de-9c66-46e9637b56f4)
-
-
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/6af76487-30e7-45d0-a26c-0629b9817c49)
+* マイナスの線をプラス側に持ってきて結束バンドでとめる
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0a289531-625f-451f-8687-1c74b572b0fd)
 ### ESP32/モータードライバ配線組み立て
+* ESP32のピンヘッダを外す
+  * ESP固定治具tool_esp32_pin_remove.stlに、M2x6タッピングビスでESP32基板を固定する  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/b60ac83b-26ab-417b-8a7e-2aa82ec11755)
+  * Twitterの動画を参照
+    * https://twitter.com/rsna6ce1/status/1659229858113658880
+    * ESP32固定治具をガムテープで留める
+    * ESP32のピンにハンダを追加する
+    * ESP32のピンにハンダごてを寝かせて当ててゆっくり5秒まる
+    * ラジオペンチで引き抜く
+    * すべてのピンを外す
+* 配線図のようにハンダ付けして配線する
+
 ### 外装カバー取り付け
