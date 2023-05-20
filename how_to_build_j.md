@@ -246,7 +246,7 @@ start finished
 ### ステー取り付け
 * 中央リングpanjan_part2.stlに3つのステーpanjan_stay.stlをM3ワッシャーとM3x8で固定する。  
 中央リングの内面にもロウソクを塗り込む  
-![image](https://github.com/rsna6ce/panjan_d/assets/86136223/57bd1611-9a55-48aa-b980-c43034455174)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/224e639c-7600-4434-9f0f-cf105182ed39)  
 * ステーは中央に取り付けるようにする。偏りがあるのはダメ  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/21ada2e6-63be-47b9-ba00-c85099ca3d5b)
 ### 左右モーター固定リング取り付け
@@ -262,7 +262,7 @@ start finished
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/3d7291c7-51b1-4fed-b0fe-d0bebde0a49d)  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/6af76487-30e7-45d0-a26c-0629b9817c49)
 * マイナスの線をプラス側に持ってきて結束バンドでとめる  
-![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0a289531-625f-451f-8687-1c74b572b0fd)
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/e8892d1a-1804-4385-862e-48d4b25e65ed)
 ### ESP32/モータードライバ配線組み立て
 * ESP32のピンヘッダを外す
   * ESP固定治具tool_esp32_pin_remove.stlに、M2x6タッピングビスでESP32基板を固定する  
@@ -281,5 +281,15 @@ start finished
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/c6a41c36-2825-4165-81fc-c17272b75895)
 * モータ側にも電線をはんだ付けする  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/06149d18-5623-4a42-b583-7259524408b6)
-
+* バッテリーボックス固定ステーpanjan_stay2.stlにESP32/モータードライバを通す  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/074ed971-7c29-4c07-93f0-fdf8c0fe5b28)
+* バッテリーボックスを載せて配線接続する（極性間違いに注意）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/a94bf85e-adfb-4f67-a958-4c6112853df9)
+* バッテリーボックス固定ステーをモーター固定リングにワッシャーを通してM3x8ネジで取り付ける（配線抜けに注意）  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0e3f38ea-0d68-4517-9254-9d6c8b94900a)
+* バッテリーボックス固定ステーにバッテリーボックスをM2x6タッピングネジで取り付ける  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/9a3af414-96f3-45ce-8829-8e7502c515e7)  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/44140896-7840-4e33-b847-9f0003cd567d)
+* モーターに配線を接続する  
+![image](https://github.com/rsna6ce/panjan_d/assets/86136223/7f453b39-7424-4273-beba-0961cc21e02c)
 ### 外装カバー取り付け
