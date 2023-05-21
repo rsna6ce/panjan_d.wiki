@@ -105,11 +105,11 @@
       * 印刷数 2  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/d3e403b8-753e-4ca6-9bec-da60fa8b84d7)
     * panjan_gear1.stl
-      * 駆動ギア
+      * 駆動ギヤ
       * 印刷数 2  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/5651998f-a194-4f79-b59e-eb1c80677d71)
     * panjan_gear2.stl
-      * モーターギア
+      * モーターギヤ
       * 印刷数 2  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/97439bd5-e9aa-407e-a5ce-b185ad5e9aeb)
     * panjan_part1.stl
@@ -244,12 +244,12 @@ https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
 * 外側にフィラメント模様が見えるように貼り付ける  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/a9ba617e-b658-4b7f-8c9d-2897000bce96)
 
-### モータ駆動パーツ組み立て
+### モータ部分の組み立て
 * 今回は3mmの穴にM3ネジを直接ねじこんでセルフタップする方式を採用している  
 モータ固定リングの組み立て前に一度M3ネジをねじ込んでネジ山を作る  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/e496980c-b0d9-4d41-89a5-5b3b213d7da8)
-* モーター軸にギヤpanjan_gear2.stlを取り付けてモータ固定リングpanjan_part1.stlにM3x30で取り付ける（左右2つ作る）  
-この時ギヤードモーターの突起がギヤと反対側に来るように取り付ける  
+* モーター軸にモーターギヤpanjan_gear2.stlを取り付けてモータ固定リングpanjan_part1.stlにM3x30で取り付ける（左右2つ作る）  
+この時ギヤードモーターの突起がモーターギヤと反対側に来るように取り付ける  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/bb758f71-7711-4738-b18d-3fd35ba56a05)
 * モータ固定リングの内側にロウソクをごしごし塗り付ける  
 ロウソクは潤滑効果があり、個体なので垂れず、ホコリが付かないという特長がある  
@@ -257,14 +257,14 @@ https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
 モーター固定リングとリールがスムーズ回転することを確認する  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/fecec927-2926-4035-b14a-ee5d1b86fbce)
 
-### メインギヤ取り付け
-* メインギヤpanjan_gear1.stlをギヤとメインギヤが嚙み合うように位置を調整しながらいれる（左右2つ作る）  
-さらにスペーサーtool_spacer.stlを入れて、リール軸の切断面と高さを合わせることでリール軸に垂直にメインギヤを取り付けることが出来る  
+### 駆動ギヤ取り付け
+* 駆動ギヤpanjan_gear1.stlをモーターギヤと駆動ギヤが嚙み合うように位置を調整しながらいれる（左右2つ作る）  
+さらにスペーサーtool_spacer.stlを入れて、リール軸の切断面と高さを合わせることでリール軸に垂直に駆動ギヤを取り付けることが出来る  
 高さを合わせたらスペーサーは外す  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/91655ba9-e780-4905-87b0-e9efc572e883)
-* もしメインギヤが少し緩くて力を入れると回ってしまう場合、
+* 駆動ギヤとリールはしっかりはまって動かないようにする必要があり、もし駆動ギヤが少し緩くて力を入れると回ってしまう場合、
   * 木工用ボンドを指で薄く塗って、よく乾かしてからはめると固く出来る場合がある
-  * それでも緩い場合は、メインギヤをリミックスして内径を0.2mmほど小さく調整してみる
+  * それでも緩い場合は、駆動ギヤをリミックスして内径を0.2mmほど小さく調整してみる
 
 ### ステー取り付け
 * 中央リングpanjan_part2.stlに3つのステーpanjan_stay.stlをM3ワッシャーとM3x8で固定する。  
