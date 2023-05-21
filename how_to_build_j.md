@@ -139,10 +139,13 @@
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/2d512653-2f74-40b7-9449-522afeef19c6)
   * 治具／ツール
     * tool_cutter_holder.stl  
+      * 印刷数 1  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/f2e04548-d038-41c2-a53b-56004101748c)
     * tool_esp32_pin_remove.stl  
+      * 印刷数 1  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/6af91aed-e9fb-4df8-9654-7e470136b3ab)
     * tool_spacer.stl  
+      * 印刷数 1  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/71852cd1-e751-46c9-b8e4-6c7ab79ea30c)
   * リールサイズが異なる場合のリミックス用
     * 4remix_panjan_gear.3mf  
@@ -323,6 +326,7 @@ https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/9a3af414-96f3-45ce-8829-8e7502c515e7)  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/44140896-7840-4e33-b847-9f0003cd567d)
 * モーターに配線を接続する  
+必要に応じて電線を結束バンドなどでまとめてください    
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/7f453b39-7424-4273-beba-0961cc21e02c)
 
 ### 外装カバー取り付け
