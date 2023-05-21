@@ -6,15 +6,16 @@
   * ANUCUBIC PLA は品質が安定していて使いやすい
   * https://amazon.co.jp/dp/B076ZMWVDY/  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/86efd13c-dc5e-4e20-b943-4d9b76bbdc86)
-  * リールのサイズが異なる場合は、モデルをリミックスして調整が必要 (後述)
+  * 異なるメーカーのサイズが異なるリールを使う場合は、モデルをリミックスして調整が必要となる (後述)
 
 ### ESP32
-* Aideepen 2個 ESP32 ESP-32S 開発ボード 2.4GHz
+* Aideepen 2個 ESP32 ESP-32S 開発ボード 2.4GHz、同等品も使用可能
+  * Aideepen は少し値段が高いが、品質が安定していて使いやすい
   * https://amazon.co.jp/dp/B07MH58JS2/  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/378ce505-eb08-4a4d-9b58-72e77161d94e)
 
 ### モータードライバ
-* VKLSVAN 5個セット DRV8833 DCモータードライブモジュール
+* VKLSVAN 5個セット DRV8833 DCモータードライブモジュール、同等品も使用可能
   * https://amazon.co.jp/dp/B098Q24ZV9/  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/6322818f-1831-464a-a63e-22078696fae5)
 
@@ -49,24 +50,24 @@
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/e9b28f8a-2755-4326-b8c4-6605842f5fcf)
 
 ### ジャンパワイヤ
-* KKHMF 3PCS 120P 1P-1P 20cm ブレッドボード・ジャンパーワイヤ、同等品も使用可
+* KKHMF 3PCS 120P 1P-1P 20cm ブレッドボード・ジャンパーワイヤ、同等品も使用可能
   * https://amazon.co.jp/dp/B072KH53HR/  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/cf65cc4d-c483-48f3-83ee-332a25913f6e)
 
 ### 両面テープ
-  * 紙製、同等品使用可    
+  * 紙製、同等品使用可能    
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/5742b033-b37f-4bbd-9ecd-3a678da2dfa1)
 
 ### ガムテープ、ダクトテープ
-* 同等品使用可  
+* 強力なテープ、同等品使用可能  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/f1cd899f-a50e-4cca-aef5-3821fcb25e91)
 
 ### スポンジテープ、スキマテープ
-* 厚さ3~5mm程度、同等品使用可  
+* 厚さ3~5mm程度、同等品使用可能  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/d1903c7f-ebab-42b3-9d01-0c8b31a7e171)
 
 ### ファスナー両面テープ
-* 同等品使用可  
+* 同等品使用可能  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/bfbc27e8-5221-4a39-87c7-6eb4d9325094)
 
 ### 耐震マット
@@ -79,7 +80,7 @@
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/d70085c3-4560-421c-bb8a-f1ab38f38206)
 
 ### 木工用ボンド
-* 同等品使用可  
+* 同等品使用可能  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/0fead866-dff1-4c7e-9029-e4172836d2d0)
 
 ### その他
@@ -158,7 +159,7 @@
   * https://github.com/rsna6ce/panjan_d
   * git cloneする
   * または、ZIPダウンロードしてから展開する  
-**※展開したディレクトリ名`panjan_d-main`を`panjan_d`に変換すること**  
+**※展開したフォルダ名`panjan_d-main`を`panjan_d`に変更すること**  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/2fc428f4-07c0-415d-83c9-a6df49b49c13)
 * panjan_d.ino を Arduino IDEで開く
 * ESP32とWindowsPCをMicroUSBケーブルで接続
@@ -167,7 +168,8 @@
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/395a0459-ebc2-4cf6-9bf5-958569adaafb)
     * COMポート番号は環境に合わせて設定する
 * PANJAN-DはWPSによりで2.4GHz Wifi接続に接続するようになっている
-  * もしWPSを使用せず固定のSSIDに接続したい場合panjan_d.ino 36行目の設定にSSIDとパスワードを入力しておく（WPSを使用する場合はこのままでOK）  
+  * もしWPSを使用せず固定のSSIDに接続したい場合panjan_d.ino 36行目の設定にSSIDとパスワードを入力しておく  
+（WPSを使用する場合は変更せずこのままでOK）  
     ```
     const char* ssid = "";
     const char* password = "";
@@ -175,6 +177,8 @@
 * ツールメニューからシリアルモニタを起動しておく
   * LFのみ 115200bps
 * スケッチメニューからマイコンボードに書き込む
+  * aideepenのESP32以外のボードを使うときは、BOOTボタンを押しながらENボタンを押して、書き込みが始まるまでBOOTボタンを押し続ける
+  * aideepenのESP32は押さなくてもOK
 * 最後のメッセージがこのようになればOK
   ```
   ...
@@ -185,7 +189,7 @@
   Leaving...
   Hard resetting via RTS pin...
   ```
-* WifiルーターのWPS機能の接続受付を開始する  
+* ESP32のENボタンを1回押して再起動し、WifiルーターのWPS機能の接続受付を開始する  
 ipアドレスとmacアドレスをメモに書いて控えておく
 ```
 hello. panjan_d.
@@ -217,10 +221,10 @@ start finished
 
 ### フィラメントリールを切る
 * プラバンカッターを tool_cutter_holder.stl にセットする  
-プラバンカッターはおそらく同等品使用を使用可能、写真は[NT 作業用カッター M-500P](https://amazon.co.jp/dp/B005TCT794/)  
+プラバンカッターはおそらく同等品使用可能、写真は[NT 作業用カッター M-500P](https://amazon.co.jp/dp/B005TCT794/)を使用  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/03d180f8-f2ef-40a3-a905-9a6296a48fab)   
 * リールを回転させながら少しずつ切り込みを入れていき、ところどころ穴が開いたらカッターで切ってつないでいく。ケガに注意！！  
-出来るだけリールの軸に垂直に、そして直線で切ることがスムーズに回転するポイントである。切り終わったらカッターなどでバリを取る。  
+出来るだけリールの軸に垂直に、そして直線で切ることがPANJAN-Dをスムーズに回転させるポイントである。切り終わったらカッターなどでバリを取る。  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/b0db270f-d7c3-475c-ae97-a8faf23e7ef1)
 
 ### フィラメントリールの寸法測定
@@ -230,9 +234,10 @@ start finished
   * 軸の長さ : 52.2mm（リールの壁と壁の間隔）  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/4bbc8897-339d-491f-819f-d6a73b7b64f5)
 * 他のメーカーのリールを使う場合、他の3Dプリンターでは精度やサイズがことなる場合がある
+  * 軸の長さが50mm以下の場合、狭すぎて電池ボックスが入らないことがあります。そのようなリールは使用できません。
   * 必要に応じてリミックス用の3mfファイルでサイズ調整したstlを作ってください
-    * panjan_gear1.stlの内径は、リール軸の直径+0.4mm程度で、きっちりはまって回らないようにする
-    * panjan_part1.stlとpanjan_part2.stlの内径は、リール軸の直径+1mm程度で、軽くするする回るようにする
+    * 駆動ギヤpanjan_gear1.stlの内径は、リール軸の直径+0.4mm程度で、きっちりはまって回らないようにする
+    * モーター固定リングpanjan_part1.stlと中央リングpanjan_part2.stlの内径は、リール軸の直径+1mm程度で、軽くするする回るようにする
   * リミックス方法は別のページをみてください
     * Windows 3D builderを使った方法を紹介  
 https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
