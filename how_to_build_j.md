@@ -260,7 +260,7 @@ https://github.com/rsna6ce/panjan_d/wiki/how_to_remix_j
 この時ギヤードモーターの突起がモーターギヤと反対側に来るように取り付ける  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/bb758f71-7711-4738-b18d-3fd35ba56a05)
 * モータ固定リングの内側にロウソクをごしごし塗り付ける  
-ロウソクは潤滑効果があり、個体なので垂れず、ホコリが付かないという特長がある  
+ロウソクは潤滑効果があり、固体なので垂れず、ホコリが付かないという特長がある  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/eaf403b9-bbc9-4d31-8e65-68676b34c07c)  
 モーター固定リングとリールがスムーズ回転することを確認する  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/fecec927-2926-4035-b14a-ee5d1b86fbce)
