@@ -11,7 +11,8 @@
 ### ESP32
 * Aideepen 2個 ESP32 ESP-32S 開発ボード 2.4GHz、同等品も使用可能
   * Aideepen は少し値段が高いが、品質が安定していて使いやすい
-  * https://amazon.co.jp/dp/B07MH58JS2/  
+  * ~~https://amazon.co.jp/dp/B07MH58JS2/~~
+  * https://amazon.co.jp/dp/B08NP2KVQZ/ (Aideepenは売り切れ、こちらは互換品)  
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/378ce505-eb08-4a4d-9b58-72e77161d94e)
 
 ### モータードライバ
