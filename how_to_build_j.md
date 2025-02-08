@@ -4,7 +4,8 @@
 ### 空いたフィラメントリール
 * 作者はANYCUBIC PLA のフィラメントリールを使用
   * ANUCUBIC PLA は品質が安定していて使いやすい
-  * https://amazon.co.jp/dp/B076ZMWVDY/ (※)   
+  * ~~https://amazon.co.jp/dp/B076ZMWVDY/~~
+  * https://amazon.co.jp/dp/B08DG5DZMZ/ (※)   
 ![image](https://github.com/rsna6ce/panjan_d/assets/86136223/86efd13c-dc5e-4e20-b943-4d9b76bbdc86)
   * 異なるメーカーのサイズが異なるリールを使う場合は、モデルをリミックスして調整が必要となる (後述)
   * (※) 2025年2月現在、AnycybicPLAは紙スプールに移行中です。<br>まとめ買いすればプラスチックスプールが手に入るかもしれません。
